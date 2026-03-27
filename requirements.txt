@@ -1,0 +1,6 @@
+py-builder-relayer-client==0.0.1
+py-builder-signing-sdk==0.0.2
+poly-eip712-structs==0.0.1
+python-dotenv==1.2.2
+eth-account==0.13.7
+eth-abi==6.0.0b1
